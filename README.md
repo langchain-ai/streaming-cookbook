@@ -1,5 +1,10 @@
 # LangChain Streaming Cookbook
 
+> [!WARNING]
+> Every example here is built on event streaming (`streamEvents(..., { version: "v3" })`, `stream_events(..., version="v3")`, and `client.threads.stream`), which is deprecated, and a future release will remove it. This repository is no longer maintained.
+>
+> To move to `stream()` and stream modes, see the migration guide for [Python](https://docs.langchain.com/oss/python/migrate/event-streaming) or [JavaScript](https://docs.langchain.com/oss/javascript/migrate/event-streaming). LangSmith deployments use `client.runs.stream` and the [streaming API](https://docs.langchain.com/langsmith/streaming). React apps move to `@langchain/react` 2.0 with the [React 2.0 migration guide](https://docs.langchain.com/oss/javascript/migrate/react-v2), and Vue, Svelte, and Angular apps move to their 0.4.x line (npm tag `lts`).
+
 This cookbook collects runnable examples for the new streaming features across LangGraph, LangChain agents, Deep Agents, and framework-specific frontend packages.
 
 ## What's New
