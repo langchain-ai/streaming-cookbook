@@ -16,8 +16,8 @@
     "dev:openui": "pnpm --filter @examples/ui-openui dev"
   },
   "devDependencies": {
-    "@tsconfig/recommended": "^1.0.13",
-    "typescript": "^7.0.2"
+    "@tsconfig/recommended": "^1.0.14",
+    "typescript": "^7.1.2"
   },
   "pnpm": {
     "overrides": {
